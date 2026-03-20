@@ -2,12 +2,12 @@
 
 import React from 'react'
 
-const SingnIn = () => {
+const Login = () => {
     return (
         <div>
-        
+            welcome to login page
         </div>
     )
 }
 
-export default SingnIn;
+export default Login;
