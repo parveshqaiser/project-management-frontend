@@ -4,6 +4,7 @@ import { AiFillEyeInvisible } from "react-icons/ai";
 import { BsFillEyeFill } from "react-icons/bs";
 import { MdPerson } from "react-icons/md";
 import { useState } from "react";
+import { Link } from "react-router-dom";
 
 const UserRegistration = () => {
 
@@ -80,7 +81,7 @@ const UserRegistration = () => {
                             />
                         </div>
                     </div>
-                    
+
                     <div>
                         <label className="block text-sm font-medium text-gray-600 mb-1">
                             Password
@@ -108,7 +109,7 @@ const UserRegistration = () => {
                 <p className="text-sm text-gray-500 mt-6 text-center">
                     Already have an account ? 
                     <span className="text-purple-600 font-medium cursor-pointer hover:underline">
-                        Login
+                        <Link to="/login">Login</Link> 
                     </span>
                 </p>
             </section>
