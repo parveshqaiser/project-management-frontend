@@ -3,6 +3,7 @@ import { MdEmail } from "react-icons/md";
 import { AiFillEyeInvisible } from "react-icons/ai";
 import { BsFillEyeFill } from "react-icons/bs";
 import { MdLock } from "react-icons/md";
+import { Link } from "react-router-dom";
 
 const Login = () => {
     const [showPassword, setShowPassword] = useState(false);
@@ -76,7 +77,7 @@ const Login = () => {
                 <p className="text-sm text-gray-500 text-center mt-6">
                     Don’t have an account?{" "}
                     <span className="text-purple-600 font-medium cursor-pointer hover:underline">
-                        Register
+                        <Link to={"/"}>Register </Link> 
                     </span>
                 </p>
             </div>
